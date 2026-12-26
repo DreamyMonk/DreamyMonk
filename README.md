@@ -1,7 +1,5 @@
 # Hey, I'm Saptrishi 👋
 
-**Recovering Full-Stack Hopeful · Data Engineer in Progress · Certified Spite Developer**
-
 **3+ Years Shipping Web Apps & Servers · Data Engineer in Progress · Certified Spite Developer**
 
 I've spent the last 3 years building production web apps and running Linux, AWS, and DigitalOcean servers at a small agency — where you either learn fast or the site goes down. Then I watched AI generate an entire web app before my coffee cooled down, realized someone still has to wrangle the cursed CSVs feeding it, and quietly switched teams to data plumbing.
